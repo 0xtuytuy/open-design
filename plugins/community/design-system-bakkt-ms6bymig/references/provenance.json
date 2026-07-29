@@ -1,0 +1,19 @@
+{
+  "candidateId": "f4abc767-7eec-4bc7-9869-2ec9af547178",
+  "projectId": "ds-bakkt",
+  "runId": "3905d117-1c18-407d-b8a4-ce9fa06e53d7",
+  "conversationId": "173f971b-e133-4990-abce-159aeecc2391",
+  "provenance": {
+    "summary": "Detected from DESIGN.md after a successful run.",
+    "detectedAt": 1785344333917
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 8181,
+      "copied": true
+    }
+  ]
+}
